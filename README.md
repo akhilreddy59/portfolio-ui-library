@@ -177,6 +177,6 @@ Contact me for any collab or for suggestions !
 ---
 
 <p align="center">
-Made with ❤️ curiosity, innovation, and endless scrolling.
+Made with ❤️ curiosity, innovation, and endless scrolling while day dreaming.
 </p>
 
