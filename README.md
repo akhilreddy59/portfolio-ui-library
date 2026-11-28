@@ -102,6 +102,7 @@ Below are **12 unique visual portfolio approaches** with examples for inspiratio
 - SiteInspire → https://www.siteinspire.com/  
 - Behance → https://www.behance.net/
 - Bento → https://www.bento.me/
+- Same Energy → https://same.energy/ 
 
 ### 🧰 Component/UI Libraries
 
